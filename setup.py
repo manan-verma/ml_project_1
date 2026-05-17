@@ -3,6 +3,8 @@ from typing import List
 
 #this function will take file name as string and will return a list of strings:
 
+#-e . ko req mein add krne se setup automatic run hoga ab
+#so remove -e . also in setup.py
 HYPEN_E_DOT = '-e .'
 
 def get_requirements(file_path: str)-> List[str]:
