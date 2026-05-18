@@ -1,4 +1,5 @@
 import sys
+from src.logger import logging
 
 #sys is a Python module that provides functions and variables to interact with the Python interpreter and the operating system environment.
 
@@ -22,3 +23,11 @@ class CustomException(Exception):
 
     def __str__(self):
         return self.error_message
+
+
+if __name__ == "__main__":
+    try:
+        a = 1/0
+    except Exception as e:
+        logging.info("divide by zero error")
+        raise CustomException(e, sys)
